@@ -46,3 +46,7 @@ PSUtil
 ### Daybreak2018Tools
 
 The repository will soon contain a module named `Daybreak2018Tools`. This module is designed to provide tools to work on the tasks.
+
+## Repository
+
+PLease try to clone the repository on your local computer and have the tools ready in time for the competition.
